@@ -1,7 +1,7 @@
 # Hi, I'm Mikha 👋
 
 **About me**
-- Two-time startup CTO, Hands-on engineer. I build AI agents and stay with them until they run in production.
+- Two-time startup technical co-founders, Hands-on engineer. I build AI agents and stay with them until they run in production.
 - 18 years in tech, including four years at Meta working with developers across Asia Pacific.
 - Most recently Chief AI Officer and Head of Labs at a cybersecurity and cyber-intelligence company based in Indonesia.
 - I mostly work on agents, evals, self-hosted open-weight models, and sovereign AI.
