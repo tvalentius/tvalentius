@@ -7,6 +7,8 @@
 - I mostly work on agents, evals, self-hosted open-weight models, and sovereign AI.
 - Based in Greater Jakarta. I work in English and Bahasa Indonesia.
 
+**Some of my selected works:**
+
 ### 1. AnythingLLM Mobile (open-source contributor)
 - **Status:** Active | **Stack:** TypeScript, Android, iOS
 - **Description:** AnythingLLM Mobile is an open-source, local-first AI agent that can run models on your phone. It works with your documents, searches the web and runs background jobs, and keeps your chats and documents stored on the phone.
